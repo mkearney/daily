@@ -1,30 +1,28 @@
-# Saturday, November 28, 2026
+# Sunday, November 29, 2026
 
-**Stocks cap their best week since April 2025; an Israeli strike kills two Doctors Without Borders staff in Gaza.**
+**Netanyahu offers his rival Eisenkot the first turn as Israel's prime minister.**
 
 ## Top stories
 
-### Israeli strike kills two MSF workers in Gaza
-Doctors Without Borders says a strike on its clinic in Gaza City Friday killed two watchmen, bringing its staff deaths in the war to 17. Israel's military says the men were Hamas members guarding the site. The WHO chief criticized the strike.
-<br>[RTÉ](https://www.rte.ie/news/middle-east/2026/1128/1600979-israeli-gaza/)
+### Netanyahu offers Eisenkot a rotation deal
+Netanyahu proposed a unity government with Gadi Eisenkot serving first as prime minister and himself as alternate, citing security threats. Eisenkot, who holds the mandate with 67 lawmakers behind him, met Netanyahu to test the offer; Yair Lapid called it a "con."
+<br>[France 24](https://www.france24.com/en/middle-east/20261128-netanyahu-says-he-is-willing-to-let-eisenkot-be-israel-s-first-pm-under-rotation-proposal)
 
-### Blast near Afghan school kills students
-At least seven students were killed and about 99 hurt when explosives stored by mining companies in a house next to a middle school in Kunar province blew up Saturday, officials say. Some reports put the toll at 10.
-<br>[AP via Yahoo](https://www.yahoo.com/news/world/articles/seven-students-killed-nearly-100-101441744.html)
+### Spain votes in snap election
+More than 38 million Spaniards are eligible to vote Sunday. Final polls put Alberto Feijóo's conservative People's Party ahead of PM Pedro Sánchez's Socialists, with the far-right Vox a likely partner. Sánchez called the vote after parliament rejected his housing measures.
+<br>[CNBC](https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html)
 
-### Banned Nvidia chips found in Shanghai (update)
-Bloomberg traced a Blackwell server rack, which can't legally go to China without a US license, to a Shanghai data center linked to Alice Huang, through loan filings. It could not establish how the hardware got there. Jensen Huang had said the systems were too big to smuggle.
-<br>[The Next Web](https://thenextweb.com/news/nvidia-blackwell-chips-alice-huang-shanghai-data-centre-bloomberg)
+### Magnitude 5.0 quake rattles Los Angeles
+The quake struck off Manhattan Beach Saturday morning, breaking windows at LAX and closing piers; a landing Delta flight was told to circle. Dozens of aftershocks followed, up to 4.8. No serious injuries were reported, and there was no tsunami threat.
+<br>[NBC Los Angeles](https://www.nbclosangeles.com/news/local/earthquake-rattles-manhattan-beach/3975678/)
 
-### Macy's parade steps off today (update)
-The storm-delayed 100th parade starts at 8:30 a.m. ET with the same lineup plus LL Cool J and Gloria Gaynor.
-<br>[AP via CNN](https://www.cnn.com/2026/11/25/us/macys-thanksgiving-day-parade-postponed)
+### Regulators shut $5.9B Indiana bank
+United Fidelity Bank of Evansville was closed Friday in the biggest US bank failure since April 2024. First Citizens takes over its deposits; no depositor lost money. The FDIC puts the cost to its insurance fund at $1.83 billion.
+<br>[CNN](https://www.cnn.com/2026/11/27/business/united-fidelity-bank-fdic)
 
-## Markets · Fri Nov 27
+## Markets
 
-S&P 500 **+1.6%** · Nasdaq **+2.3%** · Dow **+1.2%** · 10-yr 4.94% (+9 bp)
-
-Chip and AI stocks led the shortened session; the S&P rose 5.6% for the week, its best since April 2025.
+No trading since the last brief.
 
 ## Going viral
 
