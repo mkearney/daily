@@ -1,24 +1,28 @@
-# Sunday, November 29, 2026
+# Monday, November 30, 2026
 
-**Netanyahu offers his rival Eisenkot the first turn as Israel's prime minister.**
+**Spain's right wins a majority; Sánchez steps down as Socialist leader.**
 
 ## Top stories
 
-### Netanyahu offers Eisenkot a rotation deal
-Netanyahu proposed a unity government with Gadi Eisenkot serving first as prime minister and himself as alternate, citing security threats. Eisenkot, who holds the mandate with 67 lawmakers behind him, met Netanyahu to test the offer; Yair Lapid called it a "con."
-<br>[France 24](https://www.france24.com/en/middle-east/20261128-netanyahu-says-he-is-willing-to-let-eisenkot-be-israel-s-first-pm-under-rotation-proposal)
+### Right-wing bloc wins Spain's election (update)
+With nearly all votes counted, Alberto Núñez Feijóo's People's Party won 132 seats and Vox 52, a combined majority of 184 in the 350-seat Congress; Sánchez's Socialists fell to 116. Sánchez resigned as party leader Monday, AP and Reuters report. Feijóo is set to become prime minister.
+<br>[CNBC](https://www.cnbc.com/2026/11/30/spain-election-feijoo-sanchez.html)
 
-### Spain votes in snap election
-More than 38 million Spaniards are eligible to vote Sunday. Final polls put Alberto Feijóo's conservative People's Party ahead of PM Pedro Sánchez's Socialists, with the far-right Vox a likely partner. Sánchez called the vote after parliament rejected his housing measures.
-<br>[CNBC](https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html)
+### Kim Jong Un to make state visit to China
+North Korean and Chinese state media say Kim will visit at Xi Jinping's invitation, the first state visit by a North Korean leader since 1982. No dates were given. Trump has said he might meet Kim in China.
+<br>[CNBC](https://www.cnbc.com/2026/11/30/north-korea-china-kim-jong-un-xi-jinping-visit.html)
 
-### Magnitude 5.0 quake rattles Los Angeles
-The quake struck off Manhattan Beach Saturday morning, breaking windows at LAX and closing piers; a landing Delta flight was told to circle. Dozens of aftershocks followed, up to 4.8. No serious injuries were reported, and there was no tsunami threat.
-<br>[NBC Los Angeles](https://www.nbclosangeles.com/news/local/earthquake-rattles-manhattan-beach/3975678/)
+### Congo halts cobalt exports
+The world's top producer, with about 75% of supply, suspended all cobalt exports from Monday to cut a glut and lift prices. The metal is key to rechargeable batteries. A review is due in four months.
+<br>[AP via U.S. News](https://www.usnews.com/news/business/articles/2026-11-30/worlds-biggest-producer-congo-suspends-export-of-cobalt-critical-for-rechargeable-batteries)
 
-### Regulators shut $5.9B Indiana bank
-United Fidelity Bank of Evansville was closed Friday in the biggest US bank failure since April 2024. First Citizens takes over its deposits; no depositor lost money. The FDIC puts the cost to its insurance fund at $1.83 billion.
-<br>[CNN](https://www.cnn.com/2026/11/27/business/united-fidelity-bank-fdic)
+### Beach Boys co-founder Mike Love dies at 85
+Love, lead singer on "California Girls" and other hits, died Saturday in Malibu, his publicist said. No cause was given.
+<br>[CNBC](https://www.cnbc.com/2026/11/29/mike-love-beach-boys-founder-and-vocalist-dies-at-85.html)
+
+### 7.4 quake strikes Alaska's Aleutians
+The shallow quake in the western Aleutians set off a tsunami warning that was canceled without damaging waves.
+<br>[Anchorage Daily News](https://www.adn.com/alaska-news/rural-alaska/2026/11/29/74-earthquake-shakes-alaskas-western-aleutian-islands-prompts-tsunami-alerts/)
 
 ## Markets
 
