@@ -1,30 +1,30 @@
-# Tuesday, December 1, 2026
+# Wednesday, December 2, 2026
 
-**Estonia closes its border with Russia, blaming Moscow for a sabotage plot.**
+**Warren Buffett dies at 96; Michael Caine dies at 93.**
 
 ## Top stories
 
-### Estonia shuts road crossings into Russia
-Estonia closed all five road crossings Tuesday after blaming Russia's GRU military intelligence for a foiled arson plot against its defense industry; rail traffic continues. Russia's Foreign Ministry warned Estonia was "on the verge of unleashing open war." The Kremlin denies involvement.
-<br>[Washington Post](https://www.washingtonpost.com/world/2026/12/01/estonia-russia-border-close-sabotage-arson-intelligence/3432536c-ed44-11f1-9a60-dca748881cec_story.html)
+### Warren Buffett dies at 96
+Berkshire Hathaway announced the death of its chairman emeritus, who built the company over six decades into one of the world's largest. He stepped down as CEO in January, handing the role to Greg Abel. His last shareholder note in November announced about $5.5 billion in gifts to family foundations.
+<br>[Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/berkshire-hathaway-announces-passing-warren-230100518.html)
 
-### Routers blamed for nationwide ground stop (update)
-FAA contractor L3Harris says incompatible routers, starting with a new one in Arkansas, flooded the network and caused the Nov 13 ground stop that canceled more than 7,000 flights. FAA chief Bryan Bedford testifies to a House committee this week.
-<br>[NBC News](https://www.nbcnews.com/news/us-news/faa-leader-face-congress-contractor-says-incompatible-routers-caused-n-rcna612160)
+### Michael Caine dies at 93
+The British actor died Tuesday morning at his London home, his family said. He won Oscars for "Hannah and Her Sisters" and "The Cider House Rules" and retired in 2023.
+<br>[NPR](https://www.npr.org/2026/12/01/1112030692/michael-caine-dead)
 
-### Judge halts Fort Hood shooter's execution
-A federal judge paused Nidal Hasan's firing squad execution, set for Thursday, so he can pursue a claim that Trump and Hegseth exercised unlawful command influence over it. The pause could delay the execution by years. The Justice Department called the claim meritless.
-<br>[NBC News](https://www.nbcnews.com/news/us-news/fort-hood-gunman-goes-court-last-minute-bid-stop-us-militarys-first-ex-rcna611953)
+### Schumer keeps Senate Democratic leadership (update)
+Chuck Schumer beat Chris Van Hollen 38–12 in a secret ballot, the first contested Senate Democratic leader race since 1994. He becomes majority leader in January with a 56–44 majority.
+<br>[PBS NewsHour](https://pbs.org/newshour/politics/schumer-is-reelected-democratic-leader-defeating-an-insurgent-challenge-from-van-hollen)
 
-### Settlers attack West Bank churches
-Israeli settlers set fire to a Catholic church in Taybeh, attacked a church and priest's car in Aboud and tried to burn an ancient monastery overnight, leaving "religious war" graffiti. No one was hurt. Israel's military said it intervened; the US ambassador condemned the attacks.
-<br>[France 24](https://www.france24.com/en/middle-east/20261201-israeli-settlers-vandalise-set-fire-churches-occupied-west-bank)
+### Eisenkot signs coalition deals (update)
+Gadi Eisenkot reached agreements with Bennett and Lapid's party, Yisrael Beiteinu and the Democrats, but remains short of a 61-seat majority and may rely on outside support from Arab-led parties. His deadline to form a government is Dec 6.
+<br>[CBS News](https://www.cbsnews.com/news/gadi-eizenkot-israel-coalition-government-netanyahu/)
 
-## Markets · Mon Nov 30
+## Markets · Tue Dec 1
 
-S&P 500 **+0.6%** · Nasdaq **+1.4%** · Dow **+0.1%** · 10-yr 4.93% (−1 bp)
+S&P 500 **+0.8%** · Nasdaq **+1.3%** · Dow **+0.2%**
 
-Memory-chip and other tech stocks extended their rebound on the last trading day of a volatile November.
+Chip and AI stocks led; strong job-openings and factory data pushed the 10-year yield back above 5%.
 
 ## Going viral
 
