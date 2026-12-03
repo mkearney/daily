@@ -1,30 +1,24 @@
-# Wednesday, December 2, 2026
+# Thursday, December 3, 2026
 
-**Warren Buffett dies at 96; Michael Caine dies at 93.**
+**A New Jersey shooting rampage kills a police officer and two children.**
 
 ## Top stories
 
-### Warren Buffett dies at 96
-Berkshire Hathaway announced the death of its chairman emeritus, who built the company over six decades into one of the world's largest. He stepped down as CEO in January, handing the role to Greg Abel. His last shareholder note in November announced about $5.5 billion in gifts to family foundations.
-<br>[Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/berkshire-hathaway-announces-passing-warren-230100518.html)
+### Officer and two children killed in New Jersey
+A gunman killed his 7-year-old daughter and 16-year-old stepson and Barnegat police officer Evan Sands overnight Wednesday across three Ocean County towns, authorities say. Police killed the suspect, Landy Acevedo-Rodriguez, 40. His wife was wounded and a grandmother is in critical condition; four officers were hurt.
+<br>[CBS Philadelphia](https://www.cbsnews.com/philadelphia/news/officer-shot-barnegat-township-new-jersey/)
 
-### Michael Caine dies at 93
-The British actor died Tuesday morning at his London home, his family said. He won Oscars for "Hannah and Her Sisters" and "The Cider House Rules" and retired in 2023.
-<br>[NPR](https://www.npr.org/2026/12/01/1112030692/michael-caine-dead)
+### Court lets Fort Hood shooter's execution proceed (update)
+A federal appeals court lifted the stay on Nidal Hasan's firing-squad execution, now set for Saturday, calling one of his claims "patently frivolous." His lawyers asked the Supreme Court to step in. It would be the military's first execution since 1961.
+<br>[PBS NewsHour](https://www.pbs.org/newshour/nation/fort-hood-gunman-nidal-hasans-execution-by-firing-squad-can-proceed-us-appeals-court-rules)
 
-### Schumer keeps Senate Democratic leadership (update)
-Chuck Schumer beat Chris Van Hollen 38–12 in a secret ballot, the first contested Senate Democratic leader race since 1994. He becomes majority leader in January with a 56–44 majority.
-<br>[PBS NewsHour](https://pbs.org/newshour/politics/schumer-is-reelected-democratic-leader-defeating-an-insurgent-challenge-from-van-hollen)
+### Supreme Court split on AR-15 bans
+In arguments over bans in Connecticut and Cook County, Illinois, conservative justices leaned toward gun-rights challengers, while Chief Justice Roberts and Justice Barrett appeared to be the swing votes. A ruling is expected by mid-2027.
+<br>[Time](https://time.com/article/2026/12/02/supreme-court-ar-15-assault-semiautomatic-rifle-bans-constitutional-arguments/)
 
-### Eisenkot signs coalition deals (update)
-Gadi Eisenkot reached agreements with Bennett and Lapid's party, Yisrael Beiteinu and the Democrats, but remains short of a 61-seat majority and may rely on outside support from Arab-led parties. His deadline to form a government is Dec 6.
-<br>[CBS News](https://www.cbsnews.com/news/gadi-eizenkot-israel-coalition-government-netanyahu/)
+## Markets · Wed Dec 2
 
-## Markets · Tue Dec 1
-
-S&P 500 **+0.8%** · Nasdaq **+1.3%** · Dow **+0.2%**
-
-Chip and AI stocks led; strong job-openings and factory data pushed the 10-year yield back above 5%.
+S&P 500 **−0.0%** · Nasdaq **−0.4%** · Dow **+0.6%** · 10-yr 5.08% (+2 bp)
 
 ## Going viral
 
