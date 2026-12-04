@@ -1,24 +1,28 @@
-# Thursday, December 3, 2026
+# Friday, December 4, 2026
 
-**A New Jersey shooting rampage kills a police officer and two children.**
+**A blast at Russia's main nuclear weapons research center kills five.**
 
 ## Top stories
 
-### Officer and two children killed in New Jersey
-A gunman killed his 7-year-old daughter and 16-year-old stepson and Barnegat police officer Evan Sands overnight Wednesday across three Ocean County towns, authorities say. Police killed the suspect, Landy Acevedo-Rodriguez, 40. His wife was wounded and a grandmother is in critical condition; four officers were hurt.
-<br>[CBS Philadelphia](https://www.cbsnews.com/philadelphia/news/officer-shot-barnegat-township-new-jersey/)
+### Five killed at Russian nuclear center
+A gunpowder charge accidentally detonated Thursday at a conventional munitions site within the Sarov research center, the heart of Russia's nuclear weapons program, officials say. They report no radiation release and no threat to the public.
+<br>[Global News](https://globalnews.ca/news/12178880/russia-nuclear-centre-blast/)
 
-### Court lets Fort Hood shooter's execution proceed (update)
-A federal appeals court lifted the stay on Nidal Hasan's firing-squad execution, now set for Saturday, calling one of his claims "patently frivolous." His lawyers asked the Supreme Court to step in. It would be the military's first execution since 1961.
-<br>[PBS NewsHour](https://www.pbs.org/newshour/nation/fort-hood-gunman-nidal-hasans-execution-by-firing-squad-can-proceed-us-appeals-court-rules)
+### Trump signs permitting overhaul into law
+The bipartisan act sets a 60-day limit on most federal reviews of energy and infrastructure projects and bars presidents from revoking existing permits. Environmental groups warn it weakens protections. The House passed it 249–176 with 46 Democrats in favor.
+<br>[CBS News](https://www.cbsnews.com/news/trump-signs-bipartisan-permitting-reform-bill-energy-projects-baaja/)
 
-### Supreme Court split on AR-15 bans
-In arguments over bans in Connecticut and Cook County, Illinois, conservative justices leaned toward gun-rights challengers, while Chief Justice Roberts and Justice Barrett appeared to be the swing votes. A ruling is expected by mid-2027.
-<br>[Time](https://time.com/article/2026/12/02/supreme-court-ar-15-assault-semiautomatic-rifle-bans-constitutional-arguments/)
+### California AG declares death penalty unconstitutional
+Attorney General Rob Bonta told a state court that capital punishment violates California's ban on cruel or unusual punishment, citing racial disparities, and said his office will no longer defend it. The state Supreme Court will decide; California's last execution was in 2006.
+<br>[NBC News](https://www.nbcnews.com/news/us-news/california-attorney-general-says-will-no-longer-defend-death-penalty-rcna612770)
 
-## Markets · Wed Dec 2
+### Nobel Peace Prize chair dropped
+Norway's Labour Party declined to renominate committee chair Jørgen Watne Frydnes, the first time an incumbent chair has not been reappointed in the prize's history. Trump called the committee "politically controlled."
+<br>[NPR](https://www.npr.org/2026/12/04/nx-s1-6064747/head-nobel-peace-prize-ousted)
 
-S&P 500 **−0.0%** · Nasdaq **−0.4%** · Dow **+0.6%** · 10-yr 5.08% (+2 bp)
+## Markets · Thu Dec 3
+
+S&P 500 **+0.1%** · Nasdaq **+0.3%** · Dow **−0.2%** · 10-yr 5.08% (+1 bp)
 
 ## Going viral
 
