@@ -1,28 +1,26 @@
-# Friday, December 4, 2026
+# Saturday, December 5, 2026
 
-**A blast at Russia's main nuclear weapons research center kills five.**
+**US employers cut 6,000 jobs in November, days before the Fed meets.**
 
 ## Top stories
 
-### Five killed at Russian nuclear center
-A gunpowder charge accidentally detonated Thursday at a conventional munitions site within the Sarov research center, the heart of Russia's nuclear weapons program, officials say. They report no radiation release and no threat to the public.
-<br>[Global News](https://globalnews.ca/news/12178880/russia-nuclear-centre-blast/)
+### Payrolls fall unexpectedly
+The economy lost 6,000 jobs in November, against forecasts of an 86,000 gain, and September and October were revised down by 78,000. Unemployment dipped to 4.0% as the labor force shrank. The Fed, which had been expected to raise rates, meets Dec 8–9.
+<br>[CNBC](https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html)
 
-### Trump signs permitting overhaul into law
-The bipartisan act sets a 60-day limit on most federal reviews of energy and infrastructure projects and bars presidents from revoking existing permits. Environmental groups warn it weakens protections. The House passed it 249–176 with 46 Democrats in favor.
-<br>[CBS News](https://www.cbsnews.com/news/trump-signs-bipartisan-permitting-reform-bill-energy-projects-baaja/)
+### US F-16 goes down near Strait of Hormuz
+The pilot ejected near Oman's coast Friday and was picked up, first by an unmanned boat, in good condition. The cause is disputed: a US official told Military Times the jet was shot down, while Iran blamed friendly fire. CENTCOM is investigating.
+<br>[CBS News](https://www.cbsnews.com/news/f-16-downed-strait-of-hormuz-pilot-rescued-iran/)
 
-### California AG declares death penalty unconstitutional
-Attorney General Rob Bonta told a state court that capital punishment violates California's ban on cruel or unusual punishment, citing racial disparities, and said his office will no longer defend it. The state Supreme Court will decide; California's last execution was in 2006.
-<br>[NBC News](https://www.nbcnews.com/news/us-news/california-attorney-general-says-will-no-longer-defend-death-penalty-rcna612770)
+### Supreme Court lets Fort Hood execution proceed (update)
+The justices declined to halt Nidal Hasan's firing-squad execution, set for 1 p.m. Saturday at Fort Hood, without explanation. His lawyers filed a new stay request in Kansas. It would be the first military execution since 1961.
+<br>[The Hill](https://thehill.com/regulation/court-battles/6260119-supreme-court-firing-squad-execution-foot-hood-shooter-nidal-hasan/)
 
-### Nobel Peace Prize chair dropped
-Norway's Labour Party declined to renominate committee chair Jørgen Watne Frydnes, the first time an incumbent chair has not been reappointed in the prize's history. Trump called the committee "politically controlled."
-<br>[NPR](https://www.npr.org/2026/12/04/nx-s1-6064747/head-nobel-peace-prize-ousted)
+## Markets · Fri Dec 4
 
-## Markets · Thu Dec 3
+S&P 500 **−1.5%** · Nasdaq **−2.4%** · Dow **−0.8%** · 10-yr 5.01% (−7 bp)
 
-S&P 500 **+0.1%** · Nasdaq **+0.3%** · Dow **−0.2%** · 10-yr 5.08% (+1 bp)
+Nvidia fell 7.8% after disclosing internal-control weaknesses and delaying its quarterly filing, and a report that OpenAI missed revenue targets hit AI stocks; yields fell on the weak jobs data.
 
 ## Going viral
 
